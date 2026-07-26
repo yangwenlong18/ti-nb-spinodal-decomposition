@@ -27,3 +27,7 @@ data/raw/
 # Temporary files
 *.tmp
 *.log
+
+.virtual_documents/
+anaconda_projects/
+*.db
