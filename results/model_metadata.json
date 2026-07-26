@@ -1,0 +1,31 @@
+{
+  "selected_model": "Tuned Ridge",
+  "feature_columns": [
+    "normalized_time",
+    "beta",
+    "beta_squared",
+    "oxygen_concentration",
+    "oxygen_present",
+    "beta_oxygen_interaction"
+  ],
+  "target_column": "std_composition",
+  "training_run_ids": [
+    "beta_0.00_no_oxygen",
+    "beta_0.02_no_oxygen",
+    "beta_0.02_with_oxygen",
+    "beta_0.04_no_oxygen"
+  ],
+  "test_run_ids": [
+    "beta_0.01_no_oxygen"
+  ],
+  "ridge_best_parameters": {
+    "ridge__alpha": 100.0
+  },
+  "random_forest_best_parameters": {
+    "max_depth": 16,
+    "max_features": "sqrt",
+    "min_samples_leaf": 5,
+    "n_estimators": 200
+  },
+  "random_state": 42
+}
