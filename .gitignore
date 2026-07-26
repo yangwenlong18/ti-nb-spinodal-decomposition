@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Environment variables and API keys
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Large raw data and model files
+data/raw/
+*.h5
+*.hdf5
+*.ckpt
+*.pth
+*.pt
+
+# Temporary files
+*.tmp
+*.log
